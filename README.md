@@ -1,16 +1,129 @@
-## Hi there 👋
+<h1 align="center">
+  Hi 👋, I'm <span style="color:#00BFFF;">Jyoti Kashyap</span>
+</h1>
 
-<!--
-**kashyap-jyoti/kashyap-jyoti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  🚀 <b>BCA Student</b> | 💻 <b>Coding & AI Enthusiast</b><br>
+  ⚡ <i>Building Projects • Learning Daily • Sharing Knowledge</i><br>
+  🔁 <b>Code → Learn → Contribute → Repeat</b>
+</h3>
 
-Here are some ideas to get you started:
+<!-- Typing Animation -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00BFFF&size=22&center=true&vCenter=true&width=550&lines=Artificial+Intelligence+Learner;Full+Stack+Developer;Data+Structures+Enthusiast;Always+Learning+New+Skills🚀" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+<!-- Profile Views -->
+<p align="center">
+  <img src="https://img.shields.io/badge/👀%20Profile%20Views-000000?style=for-the-badge&logo=github&logoColor=white" />
+</p>
+<p align="center">
+  <b style="font-size:18px;">
+    👀 <img src="https://komarev.com/ghpvc/?username=ydevansh&label=&color=00000000&style=flat-square" height="20"/>
+  </b>
+</p>
+
+
+---
+
+<!-- Trophy -->
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FF00&size=18&center=true&vCenter=true&width=600&lines=>+Initializing+Devansh+Profile...;>+Loading+Skills...;>+AI+%7C+Web+Dev+%7C+DSA;>+Status:+Always+Learning+🚀" />
+</p>
+
+---
+
+## 🌱 Currently Learning
+<p>
+  🔥 <b>Artificial Intelligence</b><br>
+  🌐 <b>Data Communication & Networking</b><br>
+  🧠 <b>Data Structures using C</b><br>
+  ☕ <b>Object-Oriented Programming using Java</b><br>
+  🔗 <b>Blockchain Technology</b>
+</p>
+
+---
+
+## 📫 Connect With Me
+<h3 align="center">🤝 Connect with me</h3>
+
+<p align="center">
+
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/kashyapjyoti" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Jyoti-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:jyoti33604mah@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Jyoti-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+
+</p>
+
+---
+
+## ⚡ Fun Fact
+<p>
+  🏏 <b>Dance Enthusias</b><br>
+  🧠 <b>General Knowledge Geek</b><br>
+  🧩 Solve <b>Rubik's Cube</b><br>
+  🏫 <b>Class Representative</b><br>
+  💡 Always exploring new skills & challenges
+</p>
+
+---
+
+## 🤝 Connect with me
+<h3 align="left">🤝 Connect with me</h3>
+
+<p align="center">
+
+  <!-- LinkedIn -->
+  <a href="https://linkedin.com/in/kashyapjyoti" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
+  </a>
+
+  <!-- Email -->
+  <a href="mailto:jyoti33604mah@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" height="50"/>
+  </a>
+
+</p>
+
+---
+
+## 🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=bash,c,css,git,html,java,js,mysql,postgres,mongodb,python,react&perline=6" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kashyap-jyoti&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kashyap-jyoti&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kashyap-jyoti&layout=compact&theme=tokyonight" />
+</p>
+
+---
+<h3 align="center">📊 My Coding Activity</h3>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kashyap-jyoti&bg_color=0d1117&color=00BFFF&line=00BFFF&point=ffffff&area=true&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kashyap-jyoti&theme=tokyonight&hide_border=true" />
+</p>
